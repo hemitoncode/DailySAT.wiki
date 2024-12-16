@@ -1,0 +1,3 @@
+Welcome to the DailySAT Wiki!
+
+In this resource, you will find an in-depth guide on our application and how it works. This can help you with your open-source contribution for our application!
